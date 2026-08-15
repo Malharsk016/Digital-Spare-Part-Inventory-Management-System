@@ -22,8 +22,8 @@ Spare parts used in test/validation labs were previously tracked manually across
 
 ## Repository Contents
 
-* `INTERNSHIP Projects.pptx` — project presentation summarizing the system design and outcomes
-* `Internship Project Report Bosch.pdf` — full written project report
+* `INTERNSHIP Projects.pptx` : project presentation summarizing the system design and outcomes
+* `Internship Project Report Bosch.pdf` : full written project report
 
 > Note: the current repo contains the presentation and report but not source code or a build guide. Recommended next step: add the application source (or a sanitized/rebuilt version), a setup/usage section, and screenshots of the working system so the repo demonstrates the implementation directly rather than only the write-up.
 
